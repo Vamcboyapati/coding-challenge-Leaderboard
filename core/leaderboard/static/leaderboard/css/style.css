@@ -1,0 +1,76 @@
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a0a0f, #170020, #27002c, #ff0077);
+    background-size: 200% 200%;
+    animation: bgMove 7s infinite alternate;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes bgMove {
+    0% { background-position: left top; }
+    100% { background-position: right bottom; }
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff0077, #ff4fa3);
+    border: none;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 18px #ff4fa3;
+}
+.btn-danger {
+    background: linear-gradient(135deg, #ff0044, #ff335e);
+    border: none;
+}
+
+
+.top3-container {
+    margin-top: 20px;
+}
+
+.top3-row {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 40px;
+}
+.top3-row p{
+    font-family:Bebas Neue;
+    letter-spacing: 2px;
+}
+/* Card Alignment */
+.badge-card {
+    text-align: center;
+}
+s
+.badge-img {
+    display: block;
+    margin: auto;
+}
+
+
+.badge-gold {
+    width: 150px;
+    height: 150px;
+}
+
+.badge-silver,
+.badge-bronze {
+    width: 120px;
+    height: 120px;
+}
+
+.badge-name {
+    margin-top: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffdfff;
+    text-shadow: 0 0 10px #ff66c4;
+}
+
+
+

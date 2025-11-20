@@ -1,0 +1,113 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Leaderboard – Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0a0a0f, #170020, #27002c, #ff0077);
+            background-size: 200% 200%;
+            animation: bgMove 7s infinite alternate;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+        }
+        @keyframes bgMove {
+            0% { background-position: left top; }
+            100% { background-position: right bottom; }
+        }
+
+        .landing-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 0 25px rgba(255, 0, 150, 0.4);
+            width: 90%;
+            max-width: 700px;
+        }
+
+  
+        .badge-row {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            margin-bottom: 25px;
+        }
+
+        .badge-item {
+            text-align: center;
+            transition: scale 0.15s ease;
+        }
+        .badge-item:hover{
+            scale: 1.1;
+        }
+
+        .badge-img-bronze,.badge-img-silver{
+            width: 110px;
+            height: 110px;
+        }
+        .badge-img-gold{
+            width: 130px;
+            height: 130px;
+        }
+        .badge-label {
+            margin-top: 8px;
+            font-size: 18px;
+            color: #ffbbe8;
+            font-weight: 500;
+            text-shadow: 0 0 10px #ff66c4;
+        }
+
+        
+        .start-btn {
+            background: linear-gradient(135deg, #ff0077, #ff4fa3);
+            border: none;
+            padding: 12px 30px;
+            font-size: 20px;
+            color: white;
+            border-radius: 50px;
+            box-shadow: 0 0 15px #ff0077;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        .start-btn:hover {
+            box-shadow: 0 0 25px #ff4fa3;
+            transform: scale(1.05);
+        }
+      
+    </style>
+</head>
+<body>
+
+<div class="landing-box">
+
+
+    <div class="badge-row">
+        
+        <div class="badge-item">
+            <img src="{% static 'leaderboard/images/silver.png' %}" class="badge-img-silver">
+        </div>
+        <div class="badge-item">
+            <img src="{% static 'leaderboard/images/gold.png' %}" class="badge-img-gold">
+        </div>
+        <div class="badge-item">
+            <img src="{% static 'leaderboard/images/bronze.png' %}" class="badge-img-bronze">
+        </div>
+    </div>
+
+    <h1>Leaderboard System</h1>
+    <p>An interactive scoring system built using Django + MySQL + UI</p>
+
+    <a href="{% url 'leaderboard' %}" style="text-decoration: none;" class="start-btn">Open Dashboard 🚀</a>
+</div>
+
+</body>
+</html>
